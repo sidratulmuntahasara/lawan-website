@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url><loc>https://YOUR-DOMAIN.ae/en</loc><xhtml:link rel="alternate" hreflang="en-AE" href="https://YOUR-DOMAIN.ae/en"/><xhtml:link rel="alternate" hreflang="ar-AE" href="https://YOUR-DOMAIN.ae/ar"/></url>
+  <url><loc>https://YOUR-DOMAIN.ae/ar</loc><xhtml:link rel="alternate" hreflang="en-AE" href="https://YOUR-DOMAIN.ae/en"/><xhtml:link rel="alternate" hreflang="ar-AE" href="https://YOUR-DOMAIN.ae/ar"/></url>
+  <url><loc>https://YOUR-DOMAIN.ae/en/services</loc><xhtml:link rel="alternate" hreflang="en-AE" href="https://YOUR-DOMAIN.ae/en/services"/><xhtml:link rel="alternate" hreflang="ar-AE" href="https://YOUR-DOMAIN.ae/ar/services"/></url>
+  <url><loc>https://YOUR-DOMAIN.ae/ar/services</loc><xhtml:link rel="alternate" hreflang="en-AE" href="https://YOUR-DOMAIN.ae/en/services"/><xhtml:link rel="alternate" hreflang="ar-AE" href="https://YOUR-DOMAIN.ae/ar/services"/></url>
+  <url><loc>https://YOUR-DOMAIN.ae/en/projects</loc><xhtml:link rel="alternate" hreflang="en-AE" href="https://YOUR-DOMAIN.ae/en/projects"/><xhtml:link rel="alternate" hreflang="ar-AE" href="https://YOUR-DOMAIN.ae/ar/projects"/></url>
+  <url><loc>https://YOUR-DOMAIN.ae/ar/projects</loc><xhtml:link rel="alternate" hreflang="en-AE" href="https://YOUR-DOMAIN.ae/en/projects"/><xhtml:link rel="alternate" hreflang="ar-AE" href="https://YOUR-DOMAIN.ae/ar/projects"/></url>
+  <url><loc>https://YOUR-DOMAIN.ae/en/about</loc><xhtml:link rel="alternate" hreflang="en-AE" href="https://YOUR-DOMAIN.ae/en/about"/><xhtml:link rel="alternate" hreflang="ar-AE" href="https://YOUR-DOMAIN.ae/ar/about"/></url>
+  <url><loc>https://YOUR-DOMAIN.ae/ar/about</loc><xhtml:link rel="alternate" hreflang="en-AE" href="https://YOUR-DOMAIN.ae/en/about"/><xhtml:link rel="alternate" hreflang="ar-AE" href="https://YOUR-DOMAIN.ae/ar/about"/></url>
+  <url><loc>https://YOUR-DOMAIN.ae/en/contact</loc><xhtml:link rel="alternate" hreflang="en-AE" href="https://YOUR-DOMAIN.ae/en/contact"/><xhtml:link rel="alternate" hreflang="ar-AE" href="https://YOUR-DOMAIN.ae/ar/contact"/></url>
+  <url><loc>https://YOUR-DOMAIN.ae/ar/contact</loc><xhtml:link rel="alternate" hreflang="en-AE" href="https://YOUR-DOMAIN.ae/en/contact"/><xhtml:link rel="alternate" hreflang="ar-AE" href="https://YOUR-DOMAIN.ae/ar/contact"/></url>
+</urlset>
